@@ -21,7 +21,7 @@ class MainActivity : ComponentActivity() {
             Godoy_FelipeTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Greeting(
-                        name = "Android",
+                        name = "Felipe",
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
